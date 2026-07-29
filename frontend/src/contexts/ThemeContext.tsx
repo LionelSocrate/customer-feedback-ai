@@ -20,7 +20,7 @@ export default function ThemeProvider({ children }: ThemeProviderProps) {
 
   return (
     <ThemeContext.Provider value={{ mode }}>
-      <div className={mode === "dark" ? "dark" : ""}>{children}</div>
+      <div className={mode === "dark" ? "dark" : "light"}>{children}</div>
     </ThemeContext.Provider>
   );
 }
